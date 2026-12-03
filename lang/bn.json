@@ -1,0 +1,9 @@
+{
+    "Hello": "হ্যালো",
+    "See the Hello page": "হ্যালো পেজ দেখুন",
+    "Hello settings": "হ্যালো সেটিংস",
+    "Hello from your first ISPGrid add-on.": "আপনার প্রথম ISPGrid অ্যাড-অন থেকে হ্যালো।",
+    "A page from an add-on. Change the greeting on System, then Add-ons.": "একটি অ্যাড-অনের পেজ। সিস্টেম, তারপর অ্যাড-অন-এ গিয়ে শুভেচ্ছাবার্তা বদলান।",
+    "Greeting": "শুভেচ্ছাবার্তা",
+    "Shown on the Hello page. Leave empty for the default.": "হ্যালো পেজে দেখানো হয়। ডিফল্টের জন্য খালি রাখুন।"
+}

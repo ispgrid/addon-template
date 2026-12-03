@@ -1,0 +1,9 @@
+{
+    "Hello": "مرحبًا",
+    "See the Hello page": "عرض صفحة مرحبًا",
+    "Hello settings": "إعدادات مرحبًا",
+    "Hello from your first ISPGrid add-on.": "مرحبًا من أول إضافة لك في ISPGrid.",
+    "A page from an add-on. Change the greeting on System, then Add-ons.": "صفحة من إضافة. غيّر التحية من النظام، ثم الإضافات.",
+    "Greeting": "التحية",
+    "Shown on the Hello page. Leave empty for the default.": "تظهر في صفحة مرحبًا. اتركها فارغة لاستخدام التحية الافتراضية."
+}
