@@ -1,0 +1,9 @@
+{
+    "Hello": "Halo",
+    "See the Hello page": "Lihat halaman Halo",
+    "Hello settings": "Pengaturan Halo",
+    "Hello from your first ISPGrid add-on.": "Halo dari add-on ISPGrid pertama Anda.",
+    "A page from an add-on. Change the greeting on System, then Add-ons.": "Halaman dari sebuah add-on. Ubah sapaan di Sistem, lalu Add-on.",
+    "Greeting": "Sapaan",
+    "Shown on the Hello page. Leave empty for the default.": "Ditampilkan di halaman Halo. Kosongkan untuk memakai bawaan."
+}

@@ -1,0 +1,9 @@
+{
+    "Hello": "Olá",
+    "See the Hello page": "Ver a página Olá",
+    "Hello settings": "Configurações do Olá",
+    "Hello from your first ISPGrid add-on.": "Olá do seu primeiro complemento do ISPGrid.",
+    "A page from an add-on. Change the greeting on System, then Add-ons.": "Uma página de um complemento. Mude a saudação em Sistema, depois Complementos.",
+    "Greeting": "Saudação",
+    "Shown on the Hello page. Leave empty for the default.": "Aparece na página Olá. Deixe vazio para usar o padrão."
+}

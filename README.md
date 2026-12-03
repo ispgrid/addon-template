@@ -1,7 +1,7 @@
 # ISPGrid add-on template
 
 A small, working [ISPGrid](https://github.com/ispgrid/ispgrid) add-on to start yours from: one page in the Add-ons
-menu, one setting on System, then Add-ons, two permission boxes, Hindi strings, tests and CI.
+menu, one setting on System, then Add-ons, two permission boxes, strings in every panel language, tests and CI.
 
 The full guide to writing an add-on, and getting it into the ISPGrid add-on list, is in
 [ispgrid/addons](https://github.com/ispgrid/addons/blob/master/docs/creating-an-addon.md).
@@ -20,7 +20,7 @@ The full guide to writing an add-on, and getting it into the ISPGrid add-on list
    | `HelloServiceProvider` | `BillingServiceProvider` (class and file name) |
    | `hello::`, `'hello'` namespace, `hello.` setting keys, `hello.index` route | `billing` |
    | `view-hello`, `manage-hello` | your own permission names (provider, migration, views, tests) |
-   | `Hello` in strings and `lang/hi.json` | your add-on's name |
+   | `Hello` in strings and `lang/*.json` | your add-on's name |
 
    Then rename the migration file and set `name`, `description` and `authors` in composer.json, and the copyright
    line in LICENSE.
