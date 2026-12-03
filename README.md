@@ -41,6 +41,15 @@ vendor/bin/pint ../billing/src ../billing/database ../billing/routes ../billing/
 
 Never commit the checkout's changed `composer.json` and `composer.lock`.
 
+## Built with
+
+Runs inside [ISPGrid](https://github.com/ispgrid/ispgrid) and uses what it is built with: [Laravel](https://laravel.com),
+[Livewire](https://livewire.laravel.com), [Alpine.js](https://alpinejs.dev), [Tailwind CSS](https://tailwindcss.com) and
+[Heroicons](https://heroicons.com).
+
+Tests use [Pest](https://pestphp.com). Each project keeps its own licence; this add-on is not affiliated with or
+endorsed by any of them.
+
 ## License
 
 MIT
